@@ -5,7 +5,7 @@
 #include <Preferences.h>
 
 const char* ssid     = "Redmi Note 13 5G";   // debe coincidir EXACTO con tu hotspot (2,4 GHz)
-const char* password = "MartinL1";
+const char* password = "Tu_clave";
 const char* firebaseURL = "https://appiotu2-default-rtdb.firebaseio.com"; // sin / final
 
 const int PIN_TRIG = 14, PIN_ECHO = 32, PIN_LED = 27;
